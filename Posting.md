@@ -1,7 +1,7 @@
 글 작성 행위를 플랫폼화한다.
 
 ### 설계
-#### metadata on MySQL
+### metadata on MySQL
 |컬럼 명| 타입 | 기타 |
 |:---:|:---:|:---:|
 | id | varchar | pk (auto_increment) |
@@ -11,7 +11,7 @@
 | createdAt | bigint | |
 | updatedAt | bigint | |
 
-#### real data on cassandra
+### real data on cassandra
 |구분| 컬럼명 | 타입 | 기타 |
 |:---:|:---:|:---:|:---:|
 |Partition Key|service| varchar |대상 service|
