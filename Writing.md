@@ -70,6 +70,7 @@ TEXT 기반의 모든 글을 포함할 수 있다.
 |Partition Key|service| varchar |대상 service|
 ||partition_id| varchar |파티션 구분자 <br> `slot`-`writerId`-`writingId`|
 |Clustering Key|kind| varchar |글 종류 |
+||id| bigint | writing id |
 |columns|data|varchar |글 데이터|
 ||content|varchar |미디어 (확장)|
 
