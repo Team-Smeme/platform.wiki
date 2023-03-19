@@ -25,7 +25,7 @@ TEXT 기반의 모든 글을 포함할 수 있다.
   - `TBD`
 
 ## 기능
-### CRUD
+### simple CRUD
 - 글을 작성한다.
   - `POST /v{version}/writing`
 - 글을 수정한다.
@@ -40,6 +40,10 @@ TEXT 기반의 모든 글을 포함할 수 있다.
     - `DELETE /v{version}/writing?writingId=`
   - clear (전체)
     - `DELETE /v{version}/writing`
+
+### depth CRUD
+- 자식 글을 작성한다.
+  - `POST /v{version}/writing/{parentWritingId}`
 
 ## 적용 방식
 #### Mandatory
