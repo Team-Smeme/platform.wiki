@@ -1,6 +1,55 @@
+# 소개
 글 작성 행위를 플랫폼화한다.
 
-### 설계
+## 용어 정의
+- writer
+  - 글쓴이
+- writing
+  - 작성한 글
+
+## 범주
+TEXT 기반의 모든 글을 포함할 수 있다.
+- smeem
+  - 일기
+  - 한 줄 일기
+  - 일기 내 댓글
+    - 대댓글
+- 커뮤니티
+  - 게시글
+  - 댓글
+  - 대댓글
+- ..
+
+이후 미디어 기반의 글로 확장한다.
+- Writing based on Media
+  - `TBD`
+
+## 기능
+### CRUD
+- 글을 작성한다.
+  - `POST /v{version}/writing`
+- 글을 수정한다.
+  - full
+    - `PUT /v{version}/writing/{writingId}`
+  - partial
+    - `PATCH /v{version}/writing/{writingId}`
+- 글을 삭제한다.
+  - erase each (단건)
+    - `DELETE /v{version}/writing/{writingId}`
+  - erase many (다건)
+    - `DELETE /v{version}/writing?writingId=`
+  - clear (전체)
+    - `DELETE /v{version}/writing`
+
+## 적용 방식
+#### Mandatory
+- header
+  - serviceToken
+    - 요청 서비스의 플랫폼 사용 인증 토큰
+  - userId
+    - 요청자 구분자
+
+# 설계
 ### metadata on MySQL
 |컬럼 명| 타입 | 기타 |
 |:---:|:---:|:---:|
