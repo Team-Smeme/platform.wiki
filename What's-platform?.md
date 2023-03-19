@@ -1,0 +1,3 @@
+- serviceLess
+- integration
+- reducing resource
