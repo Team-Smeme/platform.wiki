@@ -17,7 +17,7 @@
 - **Single** : 단독 알림
   - 특정 사용자에게 단독으로 알림 전송
 
-**NotificationInfo** : 알림 정보
+**NotificationTemplate** : 알림 템플릿 (정보)
 알림 정보는 플랫폼 관리자에 별도로 신청해야한다.
 - 서비스 정보
   - ex) Smeem
@@ -48,7 +48,10 @@
 
 ### Topic Notification
 - 특정 서비스가 등록한 알림 정보에 맞춰 특정 사용자가 알림 등록
-  - ex) Smeme 의 사용자 "user-123" 이 Smeme 의 TOPIC 알림의 FOLLOWING 알림 유형을 ""
+  - ex) Smeme 의 사용자 "user-123" 이 Smeme 의 TOPIC 알림의 FOLLOWING 알림 유형을 `Target Topic`에 대해 구독
+
+- 특정 서비스가 등록한 알림 정보에 맞춰 특정 사용자가 알림 취소
+  - ex) Smeme 의 사용자 "user-123" 이 Smeme 의 TOPIC 알림의 FOLLOWING 알림 유형중 `Target Topic` 에 대해 구독 취소
 
 ### Single Notification
 
@@ -71,24 +74,7 @@
 
 ### Topic
 ## Executor
-- 글을 작성한다.
-  - `POST /v{version}/writing`
-- 글을 수정한다.
-  - full
-    - `PUT /v{version}/writing/{writingId}`
-  - partial
-    - `PATCH /v{version}/writing/{writingId}`
-- 글을 삭제한다.
-  - erase each (단건)
-    - `DELETE /v{version}/writing/{writingId}`
-  - erase many (다건)
-    - `DELETE /v{version}/writing?writingId=`
-  - clear (전체)
-    - `DELETE /v{version}/writing`
-
-### depth CRUD
-- 자식 글을 작성한다.
-  - `POST /v{version}/writing/{parentWritingId}`
+`TBD`
 
 ## 적용 방식
 #### Mandatory
@@ -100,3 +86,4 @@
 
 # 설계
 ### metadata on MySQL
+`TBD`
