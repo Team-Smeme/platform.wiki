@@ -33,20 +33,22 @@
 # Api
 ## Manager
 ### Cycle Notification
-#### 주기 알림 등록
 - 필요 값, Mandatory
   - `Service`, `UserId`, `NotificationMethod`, `NotificationType`, `시간 정보`
+
+#### 주기 알림 등록
 - 특정 서비스가 등록한 알림 정보에 맞춰 특정 사용자가 알림 등록
   - ex) Smeme 의 사용자 "user-123" 이 Smeme 의 CYCLE 알림 방식의 TRAINNING 알림 유형을 매주 목요일 20:00 로 등록
 
 #### 주기 알림 제거
-- 필요 값, Mandatory
-  - `Service`, `UserId`, `NotificationMethod`, `NotificationType`, `Target Topic 정보`
 
 - 특정 서비스가 등록한 알림 정보에 맞춰 특정 사용자가 등록한 알림 제거
   - ex) Smeme 의 사용자 "user-123" 이 Smeme 의 CYCLE 알림 방식의 TRAINNING 알림 유형을 취소
 
 ### Topic Notification
+- 필요 값, Mandatory
+  - `Service`, `UserId`, `NotificationMethod`, `NotificationType`, `Target Topic 정보`
+
 - 특정 서비스가 등록한 알림 정보에 맞춰 특정 사용자가 알림 등록
   - ex) Smeme 의 사용자 "user-123" 이 Smeme 의 TOPIC 알림의 FOLLOWING 알림 유형을 `Target Topic`에 대해 구독
 
