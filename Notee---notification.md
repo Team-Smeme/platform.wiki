@@ -31,7 +31,34 @@
   - ex) 일기를 작성할 시간입니다!
 
 # Api
-## Manager
+## 사용자 등록
+### POST /v1/push/users
+- 멱등성을 보장하지 않는다.
+  - 이미 등록된 서비스의 사용자에 대해 재등록 요청이 있는 경우, 409 에러를 발생한다.
+#### header
+- serviceToken : String `Mandatory`
+  - 사용 서비스 고유 토큰
+- userId : String `Mandatory`
+  - 서비스 사용자의 고유 id
+
+#### body
+|Field|Type|Mandatory|description|
+|:---:|:---:|:---:|:---:|
+|username|String|false|username 이 null 이면 <br/> 이후 template 을 활용한 알림을 사용하지 못합니다.|
+|deviceToken|String|**true**| 최초 등록될 사용자의 기기 토큰 값 |
+|service|String|**true**| 서비스 고유 타입 |
+
+```
+{
+  "username" : "대환임",
+  "deviceToken" : "abc-device-aos-token-1234", 
+  "service" : "SMEEM"
+}
+```
+
+## 디바이스 추가 등록
+#### POST /v1/push/users/{userId}/
+
 ### Cycle Notification
 - 필요 값, Mandatory
   - `Service`, `UserId`, `NotificationMethod`, `NotificationType`, `시간 정보`
